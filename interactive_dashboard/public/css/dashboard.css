@@ -1,0 +1,9 @@
+.panel-title {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.panel-body {
+    height: 300px;
+    overflow-y: auto;
+}

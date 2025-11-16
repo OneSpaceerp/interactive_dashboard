@@ -1,0 +1,10 @@
+{
+ "label": "Interactive Dashboard",
+ "links": [
+  {
+   "label": "Dashboard",
+   "type": "page",
+   "name": "dashboard"
+  }
+ ]
+}

@@ -25,7 +25,7 @@ app_license = "mit"
 # ------------------
 
 # include js, css files in header of desk.html
-# app_include_css = "/assets/interactive_dashboard/css/interactive_dashboard.css"
+app_include_css = "/assets/interactive_dashboard/css/dashboard.css"
 # app_include_js = "/assets/interactive_dashboard/js/interactive_dashboard.js"
 
 # include js, css files in header of web template
@@ -51,7 +51,7 @@ app_license = "mit"
 # Svg Icons
 # ------------------
 # include app icons in desk
-# app_include_icons = "interactive_dashboard/public/icons.svg"
+app_include_icons = "interactive_dashboard/public/images/dashboard-icon.svg"
 
 # Home Pages
 # ----------
