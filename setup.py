@@ -1,0 +1,20 @@
+from setuptools import setup, find_packages
+
+with open("requirements.txt") as f:
+	install_requires = f.read().strip().split("
+")
+
+# get version from __version__ variable in interactive_dashboard/__init__.py
+from interactive_dashboard import __version__ as version
+
+setup(
+	name="interactive_dashboard",
+	version=version,
+	description="Interactive Dashboard",
+	author="Nest Software Development",
+	author_email="info@nsd-eg.com",
+	packages=find_packages(),
+	zip_safe=False,
+	include_package_data=True,
+	install_requires=install_requires
+)
